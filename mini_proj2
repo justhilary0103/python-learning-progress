@@ -1,0 +1,23 @@
+print("===SIMPLE LOGIN SYSTEM===")
+
+usrname = input("Enter a username: ")
+passwd = input("Enter a password: ")
+
+print("\n===USER LOGIN PAGE===")
+
+attempt = 1
+
+while attempt < 4:
+  username = input("Username: ")
+  password = input("Password: ")
+
+  if username == usrname and password == passwd:
+    print("Login successful")
+    break
+  else:
+    print("Login failed")
+
+  attempt += 1
+    
+else:
+  print("Sorry! Account is locked.")
