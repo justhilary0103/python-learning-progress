@@ -1,5 +1,3 @@
-from abc import ABC, abstractmethod
-
 # Password Attempts
 attempt = 1
 
