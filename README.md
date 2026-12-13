@@ -1,4 +1,3 @@
-
 # Python Learning Progress
 
 ## Overview
