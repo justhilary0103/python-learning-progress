@@ -22,12 +22,10 @@ The purpose of this repository is to strengthen my understanding of Python funda
 
 ## Mini Projects
 
-### 1. Student Information System
-
+**1. Student Information System**
 A beginner-level project that applies Python fundamentals to manage student information.
 
-### 2. Simple Login System
-
+**2. Simple Login System**
 A basic login program that demonstrates conditional statements, loops, and login validation.
 
 ## Technologies & Development Tools
